@@ -1,0 +1,37 @@
+system,builder,purpose,data_or_code_licence,commercial_use,api,bulk,reuse,why,limits,source_url,basis,verified_on
+OpenAlex,unknown,research works graph,CC0 data (2026-11-30 record),yes,key; $1/day free per app,free snapshot ~745-770 GB,integrate,"works, authors, citations",volume is not relevance,https://help.openalex.org/access/pricing.md,fetched,2026-12-01
+Crossref,Crossref,DOI metadata,almost none under copyright; some abstracts are,yes except some abstracts,"yes, no sign-up",yes (2026-11-30 record),integrate,canonical DOI data,depends on member deposits,https://www.crossref.org/documentation/retrieve-metadata/rest-api/,fetched,2026-12-01
+Retraction Watch data,Crossref,retractions,CC0 (2026-11-30 record),yes,yes,yes,integrate,check every paper,unknown,https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/,prior record,2026-12-01
+OpenCitations,Univ. of Bologna centre,citation data,CC0; software ISC,yes,yes,unknown,integrate,open citations,unknown,https://opencitations.net/,fetched,2026-12-01
+Semantic Scholar,Ai2,"papers, citations",per item CC BY-NC or ODC-BY,mixed,contract,datasets,study,prefer OpenAlex,per-record rights,https://www.semanticscholar.org/product/api/license,fetched,2026-12-01
+Wikidata,Wikimedia,entities,CC0,yes,yes,dumps,integrate,identifiers,influence links empty for 13 of 15 sampled,https://www.wikidata.org/wiki/Wikidata:Licensing,fetched,2026-12-01
+VIAF,OCLC,name authority,ODC-BY,yes with attribution,yes,unknown,integrate,author identity,continuing API terms not checked,https://www.oclc.org/developer/api/oclc-apis/viaf.en.html,fetched,2026-12-01
+Open Library,Internet Archive,book catalogue,no new rights asserted,not as high-traffic backend,yes,monthly dumps,adapt,edition leads,translators rarely recorded in sample,https://openlibrary.org/developers/api,fetched,2026-12-01
+Sefaria links,Sefaria,passage relations,CC BY 4.0,yes,yes,GitHub/GCS,integrate,748 links on one verse,one tradition,https://developers.sefaria.org/docs/usage-of-our-name-and-logo.md,fetched,2026-12-01
+Sefaria texts,Sefaria,texts,per version; unknown as CC BY-NC,per version,yes,yes,integrate per version,edition-level rights visible,general terms unread,https://github.com/Sefaria/Sefaria-Export,fetched,2026-12-01
+Sefaria-Project code,Sefaria,platform,GPL-3.0,"yes, copyleft",-,-,study,reader design,App Store question,https://github.com/Sefaria/Sefaria-Project,fetched,2026-12-01
+Sefaria-MCP,Sefaria,LLM access,MIT,yes,14 tools,-,adapt,federation pattern,text rights separate,https://github.com/Sefaria/Sefaria-MCP,fetched,2026-12-01
+SuttaCentral,SuttaCentral,"Buddhist texts, parallels",CC0 mostly (2026-11-30 record),yes,yes,GitHub,integrate after asking,section-level parallels,requests about generative AI,https://github.com/suttacentral/sc-data,partial,2026-12-01
+Perseus canonical texts,Perseus / Tufts,Greek texts,CC BY-SA 4.0 unless noted,"yes, share-alike",repository,yes,integrate,canonical references,website bars named AI bots,https://github.com/PerseusDL/canonical-greekLit,fetched,2026-12-01
+Scaife Viewer,Perseus community,reader,MIT,yes,-,-,study,passage reading,web stack,https://github.com/scaife-viewer/scaife-viewer,fetched,2026-12-01
+OpenBible cross-references,OpenBible.info,Bible links,CC BY,yes,unknown,zip,adapt,"~340,000 references",ESV text copyrighted; votes,https://www.openbible.info/labs/cross-references/,fetched,2026-12-01
+STEPBible data,STEPBible,tagged Bible,CC BY 4.0 (2026-11-30 record),yes,-,GitHub,integrate,original languages,unknown,unknown,prior record,2026-12-01
+Standard Ebooks,Standard Ebooks L3C,edited ebooks,CC0 for its work; US public domain,yes,feeds: patrons,patrons,adapt,careful editions,non-US rights,https://standardebooks.org/about,fetched,2026-12-01
+InPhO,Indiana-hosted project (per site),philosophy ontology,CC BY-NC-SA 3.0,no,REST,OWL archive,study or license,idea relations,non-commercial,https://www.inphoproject.org/,fetched,2026-12-01
+Database of Religious History,unknown,coded religious groups,unknown,unknown,unknown,unknown,study,comparative practice,not passages,https://researchonline.lse.ac.uk/id/eprint/119500/1/Submitted_DRH_ontology_RBB.pdf,snippet,2026-12-01
+Syntopicon,Adler / Britannica,great ideas index,commercial,no,no,no,study,question-to-passage design,Western canon,https://www.wikipedia.org/wiki/Syntopicon,snippet,2026-12-01
+QuoteKG,L3S Hannover,quotation graph,unknown,unknown,unknown,public (per paper),study,misattribution tests,from Wikiquote,https://arxiv.org/pdf/2207.09562.pdf,snippet,2026-12-01
+W3C PROV,W3C,provenance vocabulary,open standard,yes,-,-,adopt ideas,"quotation, derivation",full RDF heavy,https://www.w3.org/TR/prov-dm/,fetched,2026-12-01
+Web Annotation,W3C,text anchors,open standard,yes,-,-,adopt,quote selectors,unknown,https://www.w3.org/TR/annotation-model/,fetched,2026-12-01
+IFLA LRM,IFLA,bibliographic model,unknown,unknown,-,-,adopt ideas,"work, expression, edition",abstract model,https://repository.ifla.org/handle/20.500.14598/40,fetched,2026-12-01
+SKOS,W3C,concept schemes,open standard,yes,-,-,adopt with limits,"labels, hierarchy",closeMatch too strong across traditions,https://www.w3.org/TR/skos-primer/,fetched,2026-12-01
+Nanopublications,nanopub community,citable claims,unknown,unknown,yes,yes,adapt pattern,assertion plus provenance,RDF,https://nanopub.net/,fetched,2026-12-01
+DTS 1.0,DTS committee,passage API,unknown,unknown,specification,-,study,published 2026-02-13,few corpora,https://distributed-text-services.github.io/specifications/,fetched,2026-12-01
+CIDOC CRM,CIDOC,heritage ontology,unknown,unknown,-,-,study,ISO 21127:2023,heavy,https://cidoc-crm.org/,fetched,2026-12-01
+IIIF,IIIF consortium,page images,unknown,unknown,standard,-,study,manuscripts,images only,https://iiif.io/api/,fetched,2026-12-01
+CSL styles,CSL project,citation styles,CC BY-SA,"yes, share-alike",-,GitHub,adopt,"8,500+ styles",keep notice,https://citationstyles.org/authors/,fetched,2026-12-01
+Citation.js,Citation.js,formatting,MIT,yes,-,npm,adopt candidate,"BibTeX, RIS, CSL",check plugin dependency,https://citation.js.org/,fetched,2026-12-01
+citeproc-js,Frank Bennett,CSL processor,CPAL or AGPL,conditions,-,GitHub,study,reference processor,copyleft,https://raw.githubusercontent.com/Juris-M/citeproc-js/master/LICENSE,fetched,2026-12-01
+PaperQA2,FutureHouse,grounded paper QA,Apache-2.0,yes,-,GitHub,adapt,retraction check; page citations,unknown,https://github.com/Future-House/paper-qa,fetched,2026-12-01
+Local Contexts Hub,Local Contexts,TK and BC labels,unknown,unknown,"v2, key",unknown,integrate if partnered,community labels,account costs not checked,https://localcontexts.org/support/api-guide/v2/,snippet,2026-12-01
+Open Food Facts,Open Food Facts,food products,ODbL; contents DbCL; images CC BY-SA,"yes, share-alike",unknown,unknown,integrate separately,food product data,share-alike databases,https://world.openfoodfacts.org/terms-of-use,fetched,2026-12-01
