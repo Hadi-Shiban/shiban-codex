@@ -36,6 +36,14 @@ This assumes people fast. It is about motive and display, not method.
 
 The command and the exemption come together: the sick and travellers make up the days, and some may instead feed a person in need. Who counts as "sick" is settled in Islamic law and with physicians, not by the verse alone **[I]**. Hadith and fiqh were not read.
 
+*Added 2026-12-02 (G8b):* one early-20th-century translator's note on this verse. It comes from Maulvi Muhammad Ali of the Lahore Ahmadiyya movement, whose interpretations many Muslims do not accept **[U]**. It is shown as one reading, not as "the Islamic view":
+
+> 226 The word fitly ah used m this verse is thus explained by Rgh * That by means of which a man saves himself, being the wealth which he spends on account of some devotion in which he has fallen short. The word also indicates the giving away of property by which freedom of any hind is pm chased. By those who at a able to do it are meant those who are able to feed a poor man. As regards those who cannot keep the fasts on account of constant or long illness, or who are too old or too weak (including m this class the woman who is with child or who gives suck), the practice has been to give away the moasure of one man’s food to a poor man every day during the whole month (Bkh, AD).
+>
+> *The Holy Qur-an, with English translation and commentary note 226 on 2:184, Maulvi Muhammad Ali, first edition (Woking: Islamic Review Office, 1917); Digital Library of India scan, OCR as found; US public domain (published 1917) [I]. [Source](https://archive.org/details/in.ernet.dli.2015.41790).*
+
+The note describes the practice for those unable to fast through long illness, age, pregnancy or nursing: a day's food to a poor person for each day missed. It cites Bukhari and Abu Dawud, which were not read here. Whether a given illness exempts someone remains a question for the person, their scholar and their physician **[I]**.
+
 ### Bhagavad Gita: against both extremes
 > Devotion is not his, O Ar g una! who eats too much, nor his who cats not at all; not his who is addicted to too much sleep, nor his who is (ever) awake. That devotion which destroys (all) misery is his, who takes due food and exercise 3 , who toils duly in all works, and who sleeps and awakes (in) due (time)
 >
