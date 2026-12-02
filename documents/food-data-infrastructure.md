@@ -42,6 +42,12 @@ Records reported by category: breads 10,739; peanut butters 1,295; wheat flours 
 - The submission form's required fields are barcode, brand owner, description, label nutrients, ingredients, serving, market. **Farm source, feed, animal practices and processing method are not among required or optional fields [P].** More querying cannot find them.
 - A loose search for "whole milk" matched 164,091 branded records: search is not product identification. Match by barcode.
 
+**Recheck with a personal API key (session 8, 2026-12-01)** **[P, live]**
+- Branded records matching a wildcard search: **434,090**.
+- **The API cannot give a random sample.** Both `foods/search` and `foods/list` refuse any request where page size × page number exceeds the results limit ("pageSize * pageNumber exceeded upper search results limit"; page 1,500 × 200 refused, page 60 × 200 accepted). Only the first ten-thousand-odd records of any ordering are reachable. A representative sample needs USDA's bulk download (CC0); not done here, because bulk ingestion is outside this phase without the owner's approval **[R]**.
+- Publication dates of branded records run from **2019-04-01** (oldest) to **2026-11-19** (newest), sorting by publication date both ways. The database is being updated, and old records remain alongside new ones. The 2019 floor is probably the date the branded set was loaded, not the age of the label data (modified dates back to 2017 were seen in session 4) **[I]**.
+- The session-4 conclusion stands and needs no larger sample: origin, farm and processing fields **do not exist** in the submission form, so no query can find them.
+
 ## Other sources
 - **FDA recalls:** openFDA, weekly, from 2004, CC0 unless marked; 1,196 reports dated in 2026 as of the 25 Nov update **[P]**. FDA tells users not to rely on it for medical decisions. **Meat and poultry recalls are FSIS**, whose API refused access (403). Showing FDA alone as "recalls" would be a dangerous gap.
 - **Organic operations:** USDA Organic Integrity Database; USDA says full data can be downloaded **[S]**; site refused our connection. It certifies **operations**, not proof about a package in hand **[I]**.

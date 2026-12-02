@@ -13,7 +13,7 @@ Research toward a living library of human wisdom, health and nourishment in whic
 - [Food processing](documents/food-processing.md): a method and three worked cases
 - [Nutritional evidence](documents/nutritional-evidence.md): fats, grains, sugars and processing, from abstracts, at the strength the evidence supports
 - [Cattle feed and sustainability](documents/cattle-feed-and-sustainability.md): what US beef and milk cattle eat, what labels and companies disclose, and where climate studies disagree
-- Worked themes, traditions in their own words: [forgiveness](documents/forgiveness-worked-theme.md) · [nourishment](documents/nourishment-worked-theme.md)
+- Worked themes, traditions in their own words: [forgiveness](documents/forgiveness-worked-theme.md) · [nourishment](documents/nourishment-worked-theme.md) · [grief and loss](documents/grief-worked-theme.md)
 - [Walkthrough: halal and kosher labels](documents/walkthrough-religious-food-labels.md): one question answered across scripture, law and evidence
 - [Registries](registries/README.md)
 

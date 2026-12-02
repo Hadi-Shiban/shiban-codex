@@ -10,7 +10,7 @@ CC0 1.0. Research aids, not production databases. `unknown` is explicit. A verif
 
 **health-claims.csv**, **refs-batch-e.csv**: popular health claims stated at the strength the evidence supports, and the references behind them; `basis` says whether a full text or only an abstract was read.
 
-**passages-forgiveness.csv**, **passages-nourishment.csv**: one row per quoted passage. `text` is retrieved by script, never typed; `sha1` is the first 12 hex digits of the SHA-1 of `text`, so any change is detectable. `licence_of_text` is per row: the passages are public-domain or CC0 translations, and our CC0 covers our own fields, not theirs. `what_it_does_not_say` guards against over-reading. Bhikkhu Sujato's translations are used under SuttaCentral's CC0 dedication, with attribution; SuttaCentral also asks, as a courtesy rather than a licence term, that its content not be used for generative-AI datasets, and we note that request here.
+**passages-forgiveness.csv**, **passages-nourishment.csv**, **passages-grief.csv**: one row per quoted passage. `text` is retrieved by script, never typed; `sha1` is the first 12 hex digits of the SHA-1 of `text`, so any change is detectable. `licence_of_text` is per row: the passages are public-domain or CC0 translations, and our CC0 covers our own fields, not theirs. `what_it_does_not_say` guards against over-reading. Bhikkhu Sujato's translations are used under SuttaCentral's CC0 dedication, with attribution; SuttaCentral also asks, as a courtesy rather than a licence term, that its content not be used for generative-AI datasets, and we note that request here.
 
 **sources-g.csv**: editions and translations considered for quotation, with translator death dates, US status and whether quotation is cleared.
 
