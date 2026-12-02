@@ -8,6 +8,12 @@ Research toward a living library of human wisdom, health and nourishment in whic
 - [Existing knowledge infrastructure](documents/infrastructure-and-reuse.md): what already connects authors, passages, studies and topics, and what does not
 - [Representation, citation and kinds of evidence](documents/representation-and-citation.md)
 - [Food data](documents/food-data-infrastructure.md): what open product data can and cannot say
+- [Food labels and claims](documents/labels-and-claims.md): what common label terms legally mean, mainly in the US, with some UK, EU and Australian comparisons
+- [Ingredient determinations](documents/ingredient-determinations.md): how ingredients come to be allowed in the United States, including GRAS
+- [Food processing](documents/food-processing.md): a method and three worked cases
+- [Nutritional evidence](documents/nutritional-evidence.md): fats, grains, sugars and processing, from abstracts, at the strength the evidence supports
+- Worked themes, traditions in their own words: [forgiveness](documents/forgiveness-worked-theme.md) · [nourishment](documents/nourishment-worked-theme.md)
+- [Walkthrough: halal and kosher labels](documents/walkthrough-religious-food-labels.md): one question answered across scripture, law and evidence
 - [Registries](registries/README.md)
 
 Licences: [LICENSE.md](LICENSE.md). Corrections and removal requests: [CONTRIBUTING.md](CONTRIBUTING.md).
