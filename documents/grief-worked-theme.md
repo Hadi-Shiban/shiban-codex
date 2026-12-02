@@ -115,6 +115,14 @@ He first "could not help being affected". His singing comes from a view of death
 
 A discipline of judgement practised **in advance**, about everything one loves. These lines can wound a person in fresh grief if offered at the wrong moment **[I]**.
 
+Seneca, a Stoic, allows tears within limits (added 2026-12-02, G6):
+
+> We, however, may be forgiven for bursting into tears, if only our tears have not flowed to excess, and if we have checked them by our own efforts. Let not the eyes be dry when we have lost a friend, nor let them overflow. We may weep, but we must not wail.
+>
+> *Moral Letters to Lucilius Letter 63 (On grief for lost friends), 1, Gummere, Loeb Classical Library vol. 1 (1917), via Wikisource; US public domain (Loeb vol. 1 published 1917, pre-1931). [Source](https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63).*
+
+So the Stoics themselves differ in tone: Epictetus's "restored", Seneca's "we may weep, but we must not wail" **[I]**.
+
 ## Where they disagree [I]
 Confucius, Ecclesiastes, John and Matthew treat grief as fitting, even honourable. The Dhammapada, "The Dart", the Gita, Zhuangzi and Epictetus all ask the reader to see death differently, in different ways and for different ends. These are not one teaching. The app should show this plainly. It must not tell a grieving person that their tradition says they should feel less.
 
@@ -136,4 +144,4 @@ Confucius, Ecclesiastes, John and Matthew treat grief as fitting, even honourabl
 3. **Never:** "everyone goes through five stages", "your faith says you shouldn't grieve", "time heals everything", or a Stoic or Gita passage offered as comfort in the first days without being asked for.
 
 ## Not represented
-Hadith and Islamic mourning law; rabbinic mourning (shiva, kaddish) in permitted editions; Christian funeral liturgies; Hindu shraddha texts; Seneca's consolations (public-domain translations exist; not read); Sikh and Jain texts on death; Indigenous mourning practice (only with community authority); modern writers under copyright, such as C. S. Lewis, Joan Didion and Elisabeth Kübler-Ross (**link and summary only**).
+Hadith and Islamic mourning law; rabbinic mourning (shiva, kaddish) in permitted editions; Christian funeral liturgies; Hindu shraddha texts; Seneca's formal consolations (to Marcia, Helvia, Polybius; only Letter 63 read); Sikh and Jain texts on death; Indigenous mourning practice (only with community authority); modern writers under copyright, such as C. S. Lewis, Joan Didion and Elisabeth Kübler-Ross (**link and summary only**).
