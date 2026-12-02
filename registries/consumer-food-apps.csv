@@ -1,0 +1,14 @@
+app,seller,last_update,us_rating_count,method_known,funding_known,reuse,limits,source_url,basis,verified_on
+Yuka,Yuca,2026-11-24,103048,"60% nutrition, 30% additives, 10% organic; cap 49","premium; $11,884,771 in 2025 (company)",study,hazard without dose; values in score,https://help.yuka.io/l/en/article/ijzgfvi1jq-how-are-food-products-scored,fetched,2026-12-01
+EWG's Healthy Living,Environmental Working Group,2026-11-10,3818,unknown,unknown,study,advocacy; method page 403,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Fig,"Food is Good, Inc.",2026-12-01,17057,personal restrictions,unknown,study closely,method not read,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Spoonful,Spoonful Inc.,2026-10-19,1890,unknown,unknown,study,unknown,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Fooducate,"Maple Media Apps, LLC",2026-10-06,77549,unknown,unknown,study,unknown,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Cronometer,Cronometer Software Inc,2026-11-30,101428,unknown,unknown,study,sources page 403,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+ZOE Health,Zoe Limited,2026-11-30,7162,unknown,sells supplements (2026-11-30 record),study,unknown,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Open Food Facts,Open Food Facts,2026-08-27,145,"Nutri-Score, NOVA and others",nonprofit (not rechecked),integrate data,unknown,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Bobby Approved,BA GLOBAL HOLDINGS LLC,2026-11-24,167785,unknown,unknown,study,method not read,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Olive,"Giga Studios, Inc",2026-12-01,40222,unknown,unknown,study,method not read,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+MyFitnessPal,"MyFitnessPal, Inc.",2026-11-17,2399149,unknown,unknown,study,unknown,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Trash Panda,"Trash Panda Technologies, Inc.",2026-11-29,4099,unknown,unknown,study,unknown,https://itunes.apple.com/search (US store lookup),lookup,2026-12-01
+Cornucopia scorecards,Cornucopia Institute,unknown,not an app,producer scorecards,donations (site solicits),leads,advocacy,https://www.cornucopia.org/scorecards/,fetched,2026-12-01

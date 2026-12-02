@@ -17,3 +17,7 @@ CC0 1.0. Research aids, not production databases. `unknown` is explicit. A verif
 **animal-feeds.csv**, **refs-batch-f.csv**: cattle feeds and the references behind the cattle-feed document.
 
 **producers.csv**: what named producers state about feed, drugs and certification, from their own pages on the date given. "Not found on pages read (date)" means only that: not a finding that the company does not disclose it elsewhere. `statement_type` separates company disclosure, official page and news report; `public_controversy_attributed` names its source.
+
+**consumer-food-apps.csv**: consumer food apps, their stated scoring methods and limits, from their own pages or US App Store lookups on the date given.
+
+**instruments.csv**, **refs-batch-a.csv**: questionnaires and scales considered for understanding a person's worldview and preferences, and the references behind the guided-onboarding and preference-learning documents.

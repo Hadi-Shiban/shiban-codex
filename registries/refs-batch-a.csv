@@ -1,0 +1,32 @@
+url,title,publisher,source_type,access_date,access_level,used_in,supports
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9131418,PVQ-RR in 49 groups,Assessment,academic,2026-12-01,abstract,instruments,values measurement
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10370735,Worldviews and social values,PLOS ONE (publisher not checked),academic,2026-12-01,abstract,instruments,five-type typology
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12451556,ETMCQ-R,unknown,academic,2026-12-01,abstract,instruments,epistemic trust
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11563411,German ETMCQ,unknown,academic,2026-12-01,abstract,instruments,fit problems
+https://doi.org/10.1037/rel0000201,Beyond religion and non-religion,APA,academic,2026-12-01,abstract,instruments,worldview definition
+https://doi.org/10.1037/xge0001129,Explaining the existential,APA,academic,2026-12-01,abstract,instruments,functional roles of explanations
+https://doi.org/10.1037/pspp0000288,Religious residue,APA,academic,2026-12-01,abstract,instruments,deidentification
+https://doi.org/10.1111/jssr.12827,Measuring Religiosity of East Asians,JSSR,academic,2026-12-01,abstract,instruments,multiple belonging
+https://doi.org/10.1037/pspp0000470,Morality beyond the WEIRD,APA,academic,2026-12-01,abstract,instruments,MFQ-2
+https://doi.org/10.1080/00223891.2015.1068174,CIHS,J Pers Assess,academic,2026-12-01,abstract,instruments,intellectual humility
+https://doi.org/10.3389/fpsyg.2024.1428732,Is it really a neuromyth?,Frontiers,academic,2026-12-01,abstract,instruments,matching g=0.31
+https://link.springer.com/article/10.1007/s10648-025-10002-w,Learning styles review of meta-analyses,Springer,academic,2026-12-01,snippet,instruments,d=.04
+https://www.ipip.ori.org/,IPIP,ORI,primary,2026-12-01,fetched,instruments,public domain
+https://doi.org/10.1093/pnasnexus/pgaf062,"Engagement, user satisfaction",PNAS Nexus,academic,2026-12-01,abstract,preference,engagement vs stated
+https://arxiv.org/abs/2502.09869,Beyond Explicit and Implicit,arXiv,academic,2026-12-01,abstract,preference,intentional feedback
+https://arxiv.org/abs/2604.17283,HorizonBench,arXiv,academic,2026-12-01,abstract,preference,outdated preferences
+https://arxiv.org/abs/2603.23848,BeliefShift,arXiv,academic,2026-12-01,abstract,preference,trade-off
+https://arxiv.org/abs/2304.04250,LACE,arXiv,academic,2026-12-01,abstract,preference,editable profiles
+https://arxiv.org/abs/2609.19831,Reproducing scrutable recommendations,arXiv,academic,2026-12-01,abstract,preference,uniform shift
+https://arxiv.org/abs/2309.13296,Interactive content diversity,arXiv,academic,2026-12-01,abstract,preference,exploration control
+https://arxiv.org/abs/2607.06765,When and How to Ask,arXiv,academic,2026-12-01,abstract,preference,stage
+https://arxiv.org/abs/2310.11589,GATE,arXiv,academic,2026-12-01,abstract,onboarding,elicitation
+https://arxiv.org/abs/2409.16732,Perfectly to a Tee,arXiv,academic,2026-12-01,abstract,onboarding,tailored narrative
+https://pubmed.ncbi.nlm.nih.gov/18649494/,Barnum study 2008,J Gen Psychol,academic,2026-12-01,snippet,onboarding,Barnum
+https://arxiv.org/html/2504.05862v1,Generative AI financial advisors,arXiv,academic,2026-12-01,snippet,onboarding,elicitation errors
+https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-575/,Va. Code 59.1-575,Virginia,primary,2026-12-01,fetched,preference,sensitive data definition
+https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-578/,Va. Code 59.1-578,Virginia,primary,2026-12-01,fetched,preference,consent
+https://www.insideprivacy.com/eu-data-protection/special-category-data-by-inference-cjeu-significantly-expands-the-scope-of-article-9-gdpr/,C-184/20 commentary,Inside Privacy,secondary,2026-12-01,snippet,preference,inferred data
+https://www.bytebacklaw.com/wp-content/uploads/sites/631/2024/04/Sensitive-Data-Chart-Maryland.pdf,Sensitive data chart,Byte Back,secondary,2026-12-01,snippet,preference,"Maryland, Colorado"
+https://doaj.org/article/2d4a4e3154fd4a5d9bcf8f14be5c5791,"Multiple religious belonging, Netherlands",Open Theology,academic,2026-12-01,snippet,instruments,23% or more
+https://www.cambridge.org/core/product/F86AB19035C44AE501E2053D3898849D/core-reader,TEMS USA India Germany,Cambridge,academic,2026-12-01,snippet,instruments,TEMS

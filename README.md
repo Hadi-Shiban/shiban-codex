@@ -16,6 +16,12 @@ Research toward a living library of human wisdom, health and nourishment in whic
 - Worked themes, traditions in their own words: [forgiveness](documents/forgiveness-worked-theme.md) · [nourishment](documents/nourishment-worked-theme.md) · [grief and loss](documents/grief-worked-theme.md) · [worry and anxiety](documents/anxiety-worked-theme.md) · [anger](documents/anger-worked-theme.md)
 - [Worked themes: method and coverage](documents/themes-method-and-coverage.md): what the pattern shows, a coverage table, recurring gaps, and a commentary pilot
 - [Walkthrough: halal and kosher labels](documents/walkthrough-religious-food-labels.md): one question answered across scripture, law and evidence
+- First-session research (2026-11-30), with later notes where advice was superseded:
+  [vision](documents/01-project-vision.md) · [comparable products](documents/02-comparable-products.md) · [digital libraries and APIs](documents/04-digital-libraries-and-apis.md) · [copyright and licensing](documents/07-copyright-and-licensing.md) · [knowledge taxonomy](documents/08-knowledge-taxonomy.md) · [retrieval and citation](documents/09-retrieval-and-citation-architecture.md) · [personalization and memory](documents/10-personalization-and-memory.md) · [technical options](documents/11-technical-architecture-options.md) · [AI models and APIs](documents/12-ai-model-and-api-comparison.md) · [operating costs](documents/13-operating-cost-estimates.md) · [medical safety](documents/14-medical-safety.md) · [cultural responsibility](documents/15-cultural-responsibility.md) · [privacy and regulation](documents/16-privacy-and-regulatory-research.md) · [product experience](documents/17-product-experience-and-mvp.md) · [evaluation and testing](documents/18-evaluation-and-testing.md)
+- The individual: [guided onboarding](documents/guided-onboarding.md) · [preference learning (parked)](documents/preference-learning.md) · [worldview and instruments](documents/worldview-and-instruments.md)
+- Project: [open-source path](documents/open-source-path.md) · [unresolved questions](documents/unresolved-questions.md)
+
+Legal and regulatory documents are research, not legal advice. Prices, products and laws are as of the dates given and will change. Statements about products are from their own pages or cited sources and were not tested hands-on.
 - [Registries](registries/README.md)
 
 Licences: [LICENSE.md](LICENSE.md). Corrections and removal requests: [CONTRIBUTING.md](CONTRIBUTING.md).
