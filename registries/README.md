@@ -13,3 +13,7 @@ CC0 1.0. Research aids, not production databases. `unknown` is explicit. A verif
 **passages-forgiveness.csv**, **passages-nourishment.csv**: one row per quoted passage. `text` is retrieved by script, never typed; `sha1` is the first 12 hex digits of the SHA-1 of `text`, so any change is detectable. `licence_of_text` is per row: the passages are public-domain or CC0 translations, and our CC0 covers our own fields, not theirs. `what_it_does_not_say` guards against over-reading. Bhikkhu Sujato's translations are used under SuttaCentral's CC0 dedication, with attribution; SuttaCentral also asks, as a courtesy rather than a licence term, that its content not be used for generative-AI datasets, and we note that request here.
 
 **sources-g.csv**: editions and translations considered for quotation, with translator death dates, US status and whether quotation is cleared.
+
+**animal-feeds.csv**, **refs-batch-f.csv**: cattle feeds and the references behind the cattle-feed document.
+
+**producers.csv**: what named producers state about feed, drugs and certification, from their own pages on the date given. "Not found on pages read (date)" means only that: not a finding that the company does not disclose it elsewhere. `statement_type` separates company disclosure, official page and news report; `public_controversy_attributed` names its source.
