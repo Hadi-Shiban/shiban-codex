@@ -21,3 +21,5 @@ CC0 1.0. Research aids, not production databases. `unknown` is explicit. A verif
 **consumer-food-apps.csv**: consumer food apps, their stated scoring methods and limits, from their own pages or US App Store lookups on the date given.
 
 **instruments.csv**, **refs-batch-a.csv**: questionnaires and scales considered for understanding a person's worldview and preferences, and the references behind the guided-onboarding and preference-learning documents.
+
+**health-books.csv**, **health-ideas.csv**, **interaction-sources.csv**: popular health books and their authors' standing (`standing_mark`: [O] own or institutional page, [S] search result or secondary report, [U] unverified; commercial ties as company disclosure), health ideas graded at the strength the evidence supports, and open sources for supplement-drug interactions with their reuse terms. No book was read; central claims are as commonly attributed and marked so.
